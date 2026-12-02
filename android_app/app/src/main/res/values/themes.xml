@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.RealMadridHub" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0A1128</item>
+        <item name="android:navigationBarColor">#131C38</item>
+    </style>
+</resources>
